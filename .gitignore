@@ -1,0 +1,11 @@
+.env
+.venv/
+.idea/
+__pycache__/
+*.pyc
+credentials.json
+client_secret*.json
+gmail_token.json
+private/
+.runtime/
+Архив/
